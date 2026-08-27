@@ -1,96 +1,95 @@
-<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FFF,100:FF00C8&height=220&section=header&text=YOUR%20NAME&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Creative%20Coder&descAlignY=58&descSize=18"/> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00F7FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;Building+modern+web+applications+%F0%9F%9A%80;Always+learning+something+new+%F0%9F%94%A5;Code.+Create.+Innovate.+%E2%9C%A8"/>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VIEWS&color=00F7FF&style=for-the-badge"/> <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=FOLLOWERS&style=for-the-badge&color=7B2FFF"/> <img src="https://img.shields.io/github/stars/YOUR_USERNAME?label=STARS&style=for-the-badge&color=FF00C8"/> </div>
-👨‍💻 About Me
-╔══════════════════════════════════════════════════════════════╗
-║                        ABOUT ME                              ║
-╠══════════════════════════════════════════════════════════════╣
-║                                                              ║
-║  👋 Hi! I'm YOUR NAME                                        ║
-║                                                              ║
-║  💻 Full Stack Developer                                    ║
-║  🌍 Based in Indonesia 🇮🇩                                  ║
-║  🚀 Passionate about technology & software                   ║
-║  🎨 Love creating beautiful and functional applications     ║
-║  📚 Always learning new technologies                         ║
-║                                                              ║
-║  "Great software is built with passion, patience & coffee." ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
-
-⚡ Tech Stack
 <div align="center">
-💻 Programming Languages
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php,java,cpp&perline=8"/>
 
-<br><br>
+<!-- Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3192,100:1BFFFF&height=200&section=header&text=Muhammad%20Farid&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20Tech%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
 
-🚀 Frameworks & Libraries
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,vue,laravel,tailwind&perline=8"/>
+<!-- Typing animation -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E3192&center=true&vCenter=true&width=550&lines=Halo%2C+Saya+Muhammad+Farid+%F0%9F%91%8B;Software+Developer;Selalu+Belajar+Hal+Baru;Selamat+Datang+di+Profil+Saya!" alt="Typing SVG" />
+</a>
 
-<br><br>
+<br/>
 
-🗄️ Database
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis&perline=8"/>
-
-<br><br>
-
-🛠️ Tools & Technologies
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,figma,vercel,postman&perline=8"/> </div>
-📊 GitHub Statistics
-<div align="center"> <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/> <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/> </div> <br> <div align="center"> <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/> </div>
-📈 Contribution Graph
-<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0D1117&color=00F7FF&line=7B2FFF&point=FF00C8&area=true&hide_border=true"/> </div>
-🐍 Contribution Snake
-<div align="center"> <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/> </div>
-🚀 Featured Projects
-<div align="center"> <a href="https://github.com/YOUR_USERNAME/PROJECT-1"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=PROJECT-1&theme=tokyonight&hide_border=true"/> </a> <a href="https://github.com/YOUR_USERNAME/PROJECT-2"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=PROJECT-2&theme=tokyonight&hide_border=true"/> </a>
-
-<br><br>
-
-<a href="https://github.com/YOUR_USERNAME/PROJECT-3"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=PROJECT-3&theme=tokyonight&hide_border=true"/> </a> <a href="https://github.com/YOUR_USERNAME/PROJECT-4"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=PROJECT-4&theme=tokyonight&hide_border=true"/> </a> </div>
-🎯 Current Goals
-[████████████████████████████████████████] 100%  Learn & Build
-
-[████████████████████████████████░░░░░░░░]  80%  Full Stack Development
-
-[██████████████████████████░░░░░░░░░░░░░░]  65%  Cloud & DevOps
-
-[██████████████████████░░░░░░░░░░░░░░░░░░]  55%  Open Source
-
-[████████████████░░░░░░░░░░░░░░░░░░░░░░░░]  40%  AI & Machine Learning
-
-🌐 Connect With Me
-<div align="center"> <a href="https://github.com/YOUR_USERNAME"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a> <a href="https://linkedin.com/in/YOUR_USERNAME"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> </a> <a href="https://instagram.com/YOUR_USERNAME"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/> </a> <a href="mailto:YOUR_EMAIL@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/> </a> </div>
-💬 Random Developer Quote
-<div align="center"> <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/> </div>
-🧑‍💻 Developer Mode
-<div align="center">
-┌───────────────────────────────────────────────────────┐
-│                                                       │
-│   $ whoami                                            │
-│   > YOUR_USERNAME                                     │
-│                                                       │
-│   $ status                                            │
-│   > Online 🟢                                         │
-│                                                       │
-│   $ coffee                                            │
-│   > Brewing... ☕                                     │
-│                                                       │
-│   $ mission                                           │
-│   > Build something awesome 🚀                        │
-│                                                       │
-└───────────────────────────────────────────────────────┘
+<img src="https://komarev.com/ghpvc/?username=GANTI_USERNAME&color=blueviolet&style=flat-square" alt="profile views"/>
 
 </div>
-⭐ Support My Work
+
+---
+
+### 👨‍💻 Tentang Saya
+
+- 🔭 Saat ini sedang mengerjakan **[nama proyek kamu]**
+- 🌱 Sedang belajar **[teknologi/bahasa baru]**
+- 👯 Terbuka untuk kolaborasi di bidang **[bidang/topik minat kamu]**
+- 💬 Bisa diajak diskusi soal **[topik keahlian kamu]**
+- 📫 Cara menghubungi saya: **[email kamu]**
+- ⚡ Fun fact: **[hal menarik tentang kamu]**
+
+---
+
+### 🛠️ Tech Stack
+
 <div align="center">
 
-If you like my projects, consider giving them a ⭐
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-<br> <img src="https://img.shields.io/badge/Thanks%20for%20visiting!-00F7FF?style=for-the-badge&labelColor=0D1117"/> </div>
-<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FFF,100:FF00C8&height=130&section=footer"/>
-🚀 Code • Create • Innovate
+</div>
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=GANTI_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GANTI_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=GANTI_USERNAME&theme=tokyonight&hide_border=true" width="70%" />
+
+</div>
+
+---
+
+### 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=GANTI_USERNAME&theme=tokyonight&column=7&margin-w=10&margin-h=10" width="100%"/>
+
+</div>
+
+---
+
+### 🌐 Terhubung dengan Saya
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/GANTI_LINK)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/GANTI_LINK)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:GANTI_EMAIL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://GANTI_LINK)
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1BFFFF,100:2E3192&height=100&section=footer" width="100%"/>
+
+<i>Terima kasih sudah mampir ke profil saya! ⭐ Jangan lupa follow ya~</i>
+
 </div>
