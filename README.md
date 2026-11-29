@@ -18,12 +18,11 @@
 
 ### 👨‍💻 Tentang Saya
 
-- 🔭 Saat ini sedang mengerjakan **[nama proyek kamu]**
-- 🌱 Sedang belajar **[teknologi/bahasa baru]**
-- 👯 Terbuka untuk kolaborasi di bidang **[bidang/topik minat kamu]**
-- 💬 Bisa diajak diskusi soal **[topik keahlian kamu]**
-- 📫 Cara menghubungi saya: **[email kamu]**
-- ⚡ Fun fact: **[hal menarik tentang kamu]**
+- 🔭 Saat ini sedang mengerjakan **HTML**
+- 🌱 Sedang belajar ** C# **
+- 👯 Terbuka untuk kolaborasi di bidang **Coding**
+- 💬 Bisa diajak diskusi soal **Coding**
+
 
 ---
 
